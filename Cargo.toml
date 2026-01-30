@@ -1,0 +1,17 @@
+[package]
+name = "super-festival-12306"
+version = "0.1.0"
+edition = "2021"
+authors = ["Bingo"]
+description = "12306 Rust抢票脚本"
+
+[dependencies]
+reqwest = { version = "0.11", features = ["json", "cookies"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.7"
+log = "0.4"
+env_logger = "0.10"
+chrono = "0.4"
+base64 = "0.21"
